@@ -12,6 +12,10 @@
 
 - [Neural Network from Scratch](https://rikistm.github.io/neural-network-from-scratch/): Core Deep Learning engine (MLP, Backpropagation, Computational Graphs) built from scratch using pure NumPy to demystify tensor math and the "black box".
 
+- [Mini GPT From scratch](https://rikistm.github.io/modern-minigpt-pytorch/): lightweight decoder-only GPT model built from scratch in PyTorch. Instead of using high-level model wrappers, it implements the core Transformer layers directly for full control over tensor operations and autoregressive text generation.The architecture includes Pre-Norm Transformer blocks, GELU activations, and Causal Multi-Head Self-Attention with dynamic masking. It also features a custom character-level tokenizer alongside separate scripts for training and checkpoint-based inference on Apple Silicon (MPS).
+
+
+
 ## Profiles
 - GitHub: https://github.com/RikiSTM
 - LinkedIn: https://www.linkedin.com/in/riki-sutiaman-ai-engineer
